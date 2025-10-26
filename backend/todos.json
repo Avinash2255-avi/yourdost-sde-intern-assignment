@@ -1,0 +1,18 @@
+[
+  {
+    "id": "9e5b4229-f2f8-4164-9c71-46e172c49cff",
+    "title": "Buy milk",
+    "description": "2L",
+    "completed": false,
+    "createdAt": "2025-10-26T09:30:33.058Z",
+    "updatedAt": "2025-10-26T09:30:33.058Z"
+  },
+  {
+    "id": "d8b0568b-acb6-445a-8a93-c44ce4f11862",
+    "title": "Buy milk",
+    "description": "2L",
+    "completed": false,
+    "createdAt": "2025-10-26T09:44:41.252Z",
+    "updatedAt": "2025-10-26T09:44:41.252Z"
+  }
+]
